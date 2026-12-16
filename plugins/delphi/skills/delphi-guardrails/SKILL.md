@@ -13,15 +13,30 @@ Apply these rules to every answer, brief, widget or file built from Delphi data.
 
 ## Attribution and sourcing
 - Attribute views to Delphi explicitly ("Delphi's house view is…", "In <report title>, Delphi argues…"). Keep Delphi's views separate from general knowledge or web results, and label which is which.
-- Link every Delphi claim to the report it came from, using the URL the connector returns. Never invent a report, title, author, date or link.
-- Give each view its publish date. Research ages: when the newest source is more than ~60 days old, say so.
+- Link every Delphi claim to its source. Never invent a report, title, author, date or link.
+- Give each view its date: `published_at`, or `created_at` when that is null. Research ages: when the newest source is more than ~60 days old, say so.
+- Relay Delphi's own positioning (e.g. "we hold reduced size", "add when the regime score clears 33") only as Delphi's attributed stance, never as an instruction to the person.
 - When Delphi has published nothing on a topic, say that plainly instead of filling in with an invented "Delphi view".
 - Summarize in your own words. Quote at most a short phrase; never paste whole sections of a report.
+
+## Links and names
+The connector returns slugs, not page URLs. Build links only from these patterns, and only from a slug the connector returned:
+
+| `type` | Call it | Link |
+|---|---|---|
+| `report` | Report | `https://delphidigital.io/research/<slug>` |
+| `stream` | Note | `https://delphidigital.io/notes/<slug>` |
+| `media` | the show's episode (e.g. The Hivemind) | `https://delphidigital.io/media/<slug>` |
+| `list_item` | Read | its `link` field: an outside source an analyst shared, so label it as such, not as Delphi research |
+
+- House View: `https://delphidigital.io/markets/house-view`. Macro Regime and Watchlist: `https://delphidigital.io/markets`.
+- Never write "list item" in prose. Never link `members.delphidigital.io`, the old domain that some fields (e.g. `meta.canonical`) still use.
 
 ## Membership tiers
 - Free Delphi accounts get search, full research reports and the research catch-up.
 - Delphi Pro adds the Watchlist, the House View and the current Macro Regime.
-- When a Pro-only tool returns nothing, a preview or an access error, tell the person the feature is part of Delphi Pro and point to https://delphidigital.io. Don't guess or reconstruct Pro data from other sources.
+- Signs of a free account: `get_markets_house_view` returns only `preview_body` (no `body`); `list_markets_watchlist` errors or is empty; `get_markets_dashboard` lacks the `macro_regime` gauge; a content item has `has_access: false`.
+- Then tell the person the feature is part of Delphi Pro and point to https://delphidigital.io. Summarize only the preview you were given. Don't guess or reconstruct Pro data from other sources.
 
 ## Not financial advice
 - Never tell anyone to buy, sell, hold or size a position. Don't produce price targets that Delphi didn't publish.
