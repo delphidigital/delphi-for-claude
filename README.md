@@ -8,12 +8,12 @@ The official Delphi Digital plugin for Claude. Bring Delphi research into Claude
 |---|---|---|
 | "What does Delphi think about Solana?" | Answers from Delphi's published research, with links to the reports | Free |
 | "Summarize this Delphi report" / "How has Delphi's view on ETH changed?" | Report summaries and how views changed over time | Free |
-| `/delphi-brief` or "Catch me up on Delphi" | Regime, house view and new research you haven't read | Free (regime and house view need Pro) |
+| `/delphi-brief` or "Catch me up on Delphi" | Regime, house view and new research you haven't read | Free (house view and watchlist need Pro) |
 | "Send me my Delphi brief every morning" | A daily scheduled brief | Free (Pro sections need Pro) |
-| "Alert me when the macro regime changes" | A daily check that messages you when the regime flips | Pro |
-| "Make me a Delphi macro regime widget" | A Home Screen widget for iPhone/iPad (iOS 26.4+) or Android | Pro |
+| "Alert me when the macro regime changes" | A daily check that messages you when the regime flips | Free |
+| "Make me a Delphi macro regime widget" | A Home Screen widget for iPhone/iPad (iOS 26.4+) or Android | Free (the five supporting gauges need Pro) |
 
-Delphi Pro adds the Watchlist, the House View and the current Macro Regime. Free accounts get search, full research reports and the research catch-up. See [delphidigital.io](https://delphidigital.io).
+Free accounts get search, full research reports, the research catch-up and the current Macro Regime. Delphi Pro adds the Watchlist, the House View and the five gauges behind the regime (liquidity, policy, growth, inflation, positioning). See [delphidigital.io](https://delphidigital.io).
 
 ## Install
 

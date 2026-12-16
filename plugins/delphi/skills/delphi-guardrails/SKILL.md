@@ -33,9 +33,9 @@ The connector returns slugs, not page URLs. Build links only from these patterns
 - Never write "list item" in prose. Never link `members.delphidigital.io`, the old domain that some fields (e.g. `meta.canonical`) still use.
 
 ## Membership tiers
-- Free Delphi accounts get search, full research reports and the research catch-up.
-- Delphi Pro adds the Watchlist, the House View and the current Macro Regime.
-- Signs of a free account: `get_markets_house_view` returns only `preview_body` (no `body`); `list_markets_watchlist` errors or is empty; `get_markets_dashboard` lacks the `macro_regime` gauge; a content item has `has_access: false`.
+- Free Delphi accounts get search, full research reports, the research catch-up and the Macro Regime headline (`macro_regime` gauge).
+- Delphi Pro adds the Watchlist, the House View and the other five gauges (liquidity, policy, growth, inflation, positioning).
+- Signs of a free account: `get_markets_house_view` returns only `preview_body` (no `body`); `list_markets_watchlist` errors or is empty; `get_markets_dashboard` returns only the `macro_regime` gauge; a content item has `has_access: false`.
 - Then tell the person the feature is part of Delphi Pro and point to https://delphidigital.io. Summarize only the preview you were given. Don't guess or reconstruct Pro data from other sources.
 
 ## Not financial advice

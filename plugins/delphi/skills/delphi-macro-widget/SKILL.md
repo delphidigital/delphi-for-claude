@@ -8,13 +8,15 @@ description: >
 
 # Delphi Macro Regime widget
 
-Builds a phone Home Screen widget showing Delphi's Macro Regime from the Delphi connector. Follow the **delphi-guardrails** skill throughout. The Macro Regime is part of Delphi Pro.
+Builds a phone Home Screen widget showing Delphi's Macro Regime from the Delphi connector. Follow the **delphi-guardrails** skill throughout. Every member gets the Macro Regime; the five supporting gauges are part of Delphi Pro.
 
 ## Before building
 1. If no Delphi tools are available (loaded or deferred), tell the person to connect Delphi from the plugin's Connectors tab and stop.
 2. Load the built-in widget skill for their device: `anthropic-skills:iphone-widget-builder` for iPhone/iPad, `anthropic-skills:android-widget-builder` for Android. Follow it fully; its steps, checks, connector flow and publishing rules take precedence. This skill only adds what to show and how to read the data.
 3. The widget uses ONE connector, Delphi. Its data call is `get_markets_dashboard` (no arguments).
-4. Call `get_markets_dashboard` once now. If the `macro_regime` gauge is missing, the person doesn't have Delphi Pro: say so, link https://delphidigital.io, and offer a widget of the latest unread research (`get_personalized_content`) instead.
+4. Call `get_markets_dashboard` once now.
+   - If it returns only `macro_regime`, the person is on a free account: build the regime-only design (small, or medium without component rows), and mention once that the supporting gauges are part of Delphi Pro (https://delphidigital.io).
+   - If `macro_regime` is missing or the call fails, it's a connector or data problem, not the tier: say so and stop.
 
 ## Reading `get_markets_dashboard`
 The response has `gauges`, a list, and `generated_at`. Each gauge has `key`, `name`, `frequency`, `latest`, `latest_100` and `components`.
