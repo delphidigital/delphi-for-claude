@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
+- **0.1.12:** corrected plans: in Claude, the Macro Regime, its widget and its alert are part of Delphi Pro. Plus pictures of where to check for updates. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0112---2026-12-16)
 - **0.1.11:** no more "1 with warnings" on the Delphi marketplace, and the exact steps to get updates. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0111---2026-12-16)
 - **0.1.10:** the plugin's home is now [delphi-for-claude](https://github.com/delphidigital/delphi-for-claude); Claude shows it as "From delphi-for-claude". [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0110---2026-12-16)
-- **0.1.7:** how to get updates: use **Check for updates** in the delphi-for-claude marketplace's menu. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#017---2026-12-16)
 
 ## What you can do
 
@@ -14,10 +14,10 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 |---|---|---|
 | "What does Delphi think about Solana?" | Answers from Delphi's published research, with links to the reports | Free |
 | "Summarize this Delphi report" / "How has Delphi's view on ETH changed?" | Report summaries and how views changed over time | Free |
-| `/delphi-brief` or "Catch me up on Delphi" | Regime, house view and new research you haven't read | Free (house view and watchlist need Pro) |
+| `/delphi-brief` or "Catch me up on Delphi" | Regime, house view and new research you haven't read | Free (regime, house view and watchlist need Pro) |
 | "Send me my Delphi brief every morning" | A daily scheduled brief | Free (Pro sections need Pro) |
-| "Alert me when the macro regime changes" | A daily check that messages you when the regime flips | Free |
-| "Make me a Delphi macro regime widget" | A Home Screen widget for iPhone/iPad (iOS 26.4+) or Android | Free (the five supporting scores need Pro) |
+| "Alert me when the macro regime changes" | A daily check that messages you when the regime flips | Pro |
+| "Make me a Delphi macro regime widget" | A Home Screen widget for iPhone/iPad (iOS 26.4+) or Android | Pro |
 
 ## Install
 
@@ -45,7 +45,7 @@ Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
 
 | Name | What it shows | Plan | Ask Claude |
 |---|---|---|---|
-| Macro Regime | Delphi's market regime (risk-on/risk-off) with its 0–100 score, plus the Liquidity, Policy, Growth, Inflation and Positioning scores | Free (the five scores need Pro) | "Make me a Delphi macro regime widget" |
+| Macro Regime | Delphi's market regime (risk-on/risk-off) with its 0–100 score, plus the Liquidity, Policy, Growth, Inflation and Positioning scores | Pro | "Make me a Delphi macro regime widget" |
 
 **Example: the Macro Regime widget on an iPhone**
 
@@ -59,7 +59,7 @@ Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
 4. Long-press an empty spot on your Home Screen → **Edit** → **Add Widget**. Search for **Claude**, tap it, swipe to the size you want, and tap **Add Widget**.
 5. If the new widget doesn't show the regime yet, long-press it → **Edit Widget** → **Widget**, and choose **Delphi Macro Regime**.
 
-**Change the size later:** long-press the widget and pick a size from the icons at the top of the menu. Larger sizes add the five supporting scores (Pro).
+**Change the size later:** long-press the widget and pick a size from the icons at the top of the menu. Larger sizes add the five supporting scores.
 
 On Android, step 4 is instead: long-press the Home Screen → **Widgets** → **Claude**, then drag the widget onto your Home Screen.
 
@@ -74,13 +74,17 @@ Widgets refresh on their own using your Delphi connection. If one stops updating
 ## Getting updates
 
 - **In Claude:** open **Customize → Plugins → Add → Manage marketplaces**. On **delphi-for-claude**, open the **⋯** menu and click **Check for updates**. Do this when we announce a new version, or any time you want the latest. The Delphi plugin's **Files** tab shows which version you have.
+
+  <img src="https://raw.githubusercontent.com/delphidigital/delphi-for-claude/main/docs/images/manage-marketplaces.png" alt="The Add menu on Claude's Plugins page, with Manage marketplaces at the bottom" width="240"> <img src="https://raw.githubusercontent.com/delphidigital/delphi-for-claude/main/docs/images/check-for-updates.png" alt="The delphi-for-claude marketplace's menu, with Check for updates at the top" width="320">
+
+  After an update, Claude may show a notice that the plugin's files changed. That's expected.
 - **In Claude Code:** run `claude plugin update delphi@delphi-digital`, then `/reload-plugins` in any open session (or restart Claude Code).
 
 See what changed in the [changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md).
 
 ## Plans
 
-Free Delphi accounts get search, full research reports, the research catch-up and the current Macro Regime. Delphi Pro adds the Watchlist, the House View and the five scores behind the regime (Liquidity, Policy, Growth, Inflation, Positioning). See [delphidigital.io](https://delphidigital.io); for connector help, see [delphidigital.io/connect](https://delphidigital.io/connect).
+Free Delphi accounts get search, full research reports and the research catch-up. Delphi Pro adds the Macro Regime (and its widget and alert), the House View and the Watchlist. See [delphidigital.io](https://delphidigital.io); for connector help, see [delphidigital.io/connect](https://delphidigital.io/connect).
 
 ## Not investment advice
 

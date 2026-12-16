@@ -8,17 +8,17 @@ description: >
 
 # Delphi Macro Regime widget
 
-Builds a phone Home Screen widget showing Delphi's Macro Regime from the Delphi connector. Follow the **delphi-guardrails** skill throughout. Every member gets the Macro Regime; the five supporting gauges are part of Delphi Pro.
+Builds a phone Home Screen widget showing Delphi's Macro Regime from the Delphi connector. Follow the **delphi-guardrails** skill throughout. The Macro Regime is part of Delphi Pro.
 
 ## Before building
-1. Find the Delphi connector by its tools, as **delphi-guardrails** describes (not by a connector name containing "Delphi"). If its tools aren't available (loaded or deferred), tell the person to connect it from the Delphi plugin's **Connectors** tab and stop.
+1. Find the Delphi connector by its tools, as **delphi-guardrails** describes (not by a connector name containing "Delphi"). If none of its tools are available (loaded or deferred), tell the person to connect it from the Delphi plugin's **Connectors** tab and stop.
+   - If its research tools are there but `get_markets_dashboard` isn't, the person is on a free account: say the Macro Regime widget is part of Delphi Pro (https://delphidigital.io) and stop. Don't build it from research instead. You may offer a separate widget of their latest unread research (`get_personalized_content`).
 2. Load the built-in widget skill for their device: `anthropic-skills:iphone-widget-builder` for iPhone/iPad, `anthropic-skills:android-widget-builder` for Android. Follow it for building, checks and publishing. **The data source below is fixed and overrides any data exploration it suggests.**
 3. The widget uses ONE connector, the Delphi connector at `https://delphidigital.io/mcp`, and ONE data call: `get_markets_dashboard` (no arguments). Declare only that tool for the widget.
    - Never build the regime from research: no `search_content` or `get_content_item`, and no numbers, labels or "previous score" extracted from a Report or Note, by pattern or by asking Claude. Notes go stale; the dashboard is the live series.
    - Never pick another Delphi-named connector for the widget, even one the person names loosely ("the Delphi MCP").
    - Don't show portfolio weights or allocations.
 4. Call `get_markets_dashboard` once now.
-   - If it returns only `macro_regime`, the person is on a free account: build the regime-only design (small, or medium without component rows), and mention once that the supporting gauges are part of Delphi Pro (https://delphidigital.io).
    - If `macro_regime` is missing or the call fails, it's a connector or data problem, not the tier: say so and stop.
 
 ## Reading `get_markets_dashboard`

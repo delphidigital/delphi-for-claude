@@ -33,9 +33,9 @@ The connector returns slugs, not page URLs. Build links only from these patterns
 - Never write "list item" in prose. Never link `members.delphidigital.io`, the old domain that some fields (e.g. `meta.canonical`) still use.
 
 ## Membership tiers
-- Free Delphi accounts get search, full research reports, the research catch-up and the Macro Regime headline (`macro_regime` gauge).
-- Delphi Pro adds the Watchlist, the House View and the other five gauges (liquidity, policy, growth, inflation, positioning).
-- Signs of a free account: `get_markets_house_view` returns only `preview_body` (no `body`); `list_markets_watchlist` errors or is empty; `get_markets_dashboard` returns only the `macro_regime` gauge; a content item has `has_access: false`.
+- Free Delphi accounts get search, full research reports and the research catch-up.
+- Delphi Pro adds the Macro Regime (all gauges), the House View and the Watchlist.
+- The connector only offers `get_markets_dashboard`, `get_markets_house_view` and `list_markets_watchlist` to Pro members (and Delphi staff). When the research tools are there but those three aren't, the person is on a free account. Also: a content item with `has_access: false`, or a House View with only `preview_body`.
 - Then tell the person the feature is part of Delphi Pro and point to https://delphidigital.io. Summarize only the preview you were given. Don't guess or reconstruct Pro data from other sources.
 
 ## Not financial advice
@@ -45,7 +45,7 @@ The connector returns slugs, not page URLs. Build links only from these patterns
 - Close any portfolio-specific discussion with a one-line reminder that Delphi research is not investment advice.
 
 ## The Delphi connector
-- "The Delphi connector" in these skills means the one this plugin installs, at `https://delphidigital.io/mcp`. Recognize it by its tools: `search_content`, `get_content_item`, `get_personalized_content`, `record_content_interaction`, `get_markets_dashboard`, `get_markets_house_view` and `list_markets_watchlist`.
+- "The Delphi connector" in these skills means the one this plugin installs, at `https://delphidigital.io/mcp`. Recognize it by its tools: `search_content`, `get_content_item`, `get_personalized_content` and `record_content_interaction` for every member, plus `get_markets_dashboard`, `get_markets_house_view` and `list_markets_watchlist` for Pro members.
 - Other connectors with "Delphi" in the name (for example internal Delphi tools) are different services. Never call them, connect them or start their sign-in for anything these skills do.
 - If the tools above aren't available (loaded or deferred), the person hasn't connected the plugin's connector yet. Tell them to open the Delphi plugin's **Connectors** tab, click **Connect** and sign in with their Delphi account. Don't offer another Delphi-named connector instead.
 - If sign-in loops, they should remove the connector and add it again.

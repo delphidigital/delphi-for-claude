@@ -20,7 +20,7 @@ Answer questions from Delphi Digital's published research through the Delphi con
 2. **Read.** Open the 1–3 most relevant items with `get_content_item`. Its `type` is plural (`reports`, `streams`, `media`, `list_item`); pass the hit's `id` or `slug`.
    - A long report's `body` is HTML that can run to hundreds of thousands of characters. Open at most one or two long reports per answer, and use `key_takeaways`, `excerpt` and `toc` to find what matters in them.
    - Don't answer from search excerpts alone when the full report is available.
-3. **Add Delphi Markets.** When the question is about markets, positioning or the macro outlook, also call `get_markets_dashboard` for the current regime (all members) and `get_markets_house_view` (Pro; use `body`, dated by `published_at`). If relevant, call `list_markets_watchlist` (Pro). When a Pro tool returns only a preview or nothing, note that it's part of Delphi Pro and continue.
+3. **Add Delphi Markets (Pro).** When the question is about markets, positioning or the macro outlook, also call `get_markets_dashboard` for the current regime and `get_markets_house_view` (use `body`, dated by `published_at`). If relevant, call `list_markets_watchlist`. When these tools aren't available or return only a preview, note that they're part of Delphi Pro and continue.
 4. **Answer.**
    - Lead with Delphi's view in 1–3 sentences.
    - Follow with the key arguments, the risks or counterpoints Delphi raises, and what would change the view.

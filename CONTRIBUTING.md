@@ -40,7 +40,7 @@ A new plugin in the marketplace needs every member to install it by hand. Create
 - Write the `description` in the third person ("This skill should be used when…") with the phrases members will actually say. Don't overlap another skill's triggers.
 - Write the body in the imperative, under ~2,000 words. Put detail in `references/` next to `SKILL.md`.
 - Name the exact Delphi MCP tools it calls and which response fields to show. Check them against the live connector, not from memory: field names, `type` values and plural/singular forms differ between tools.
-- Say which data is Pro-only and what to do when it's missing. Tiers come from hydra's MCP code (e.g. free accounts can read the `macro_regime` gauge; the other gauges, House View and Watchlist are Pro), so check there when in doubt.
+- Say which data is Pro-only and what to do when it's missing. Tiers come from hydra's MCP code, so check there, not the website: `Hydra.Mcp.Markets.allowed?/1` lists the markets tools only for Pro members and staff, even though delphidigital.io shows free accounts the regime.
 - Follow `delphi-guardrails`: attribute and link Delphi views using its link patterns, never invent reports, no buy/sell advice.
 
 ## Adding a widget
@@ -51,7 +51,7 @@ The skill must:
 - check that Delphi tools are available, and if not, send the member to the plugin's **Connectors** tab
 - load `anthropic-skills:iphone-widget-builder` or `anthropic-skills:android-widget-builder`, and defer to it for building, checks and publishing
 - name the exact Delphi MCP tool(s) and response fields to display, and how to format them (e.g. `latest_100`, not the raw `latest` value)
-- handle Pro-only data: if it's missing, say it's part of Delphi Pro, and offer a free alternative widget (or a free-tier layout) if one exists
+- handle Pro-only data: if the tool isn't available or the data is missing, say it's part of Delphi Pro, and offer a free alternative widget if one exists
 - give the design: the hero value, what small/medium/large each add, color meaning, and a refresh interval matched to how often the data changes
 - link items to their Delphi page URLs and follow `delphi-guardrails`
 

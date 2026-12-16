@@ -4,6 +4,15 @@ What's new in the Delphi plugin for Claude. Newest first. To get the latest vers
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.12] - 2026-12-16
+
+### Fixed
+- Plans are corrected: in Claude, the Macro Regime, the Macro Regime widget and the regime-change alert are part of Delphi Pro. Since 0.1.2 these were wrongly described as free; a free account can't get them through Claude. (Pro)
+- Free accounts asking for the Macro Regime widget are told it's part of Delphi Pro, rather than told their connector is broken.
+
+### Changed
+- Getting updates shows where **Manage marketplaces** and **Check for updates** are.
+
 ## [0.1.11] - 2026-12-16
 
 ### Fixed
@@ -93,6 +102,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - "Make me a Delphi macro regime widget": a Home Screen widget for iPhone, iPad or Android.
 - Ground rules for every answer: Delphi's views attributed and linked, no invented reports, and no buy or sell advice.
 
+[0.1.12]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.11...v0.1.12
 [0.1.11]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.10...v0.1.11
 [0.1.10]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.9...v0.1.10
 [0.1.9]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.8...v0.1.9
