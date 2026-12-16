@@ -1,6 +1,12 @@
 # Delphi for Claude
 
-The official Delphi Digital plugin for Claude. Bring Delphi research into Claude on web, desktop and mobile.
+The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any topic, catch up on research you haven't read, and keep the Macro Regime on your Home Screen, in Claude on web, desktop and mobile.
+
+## What's new
+
+- **0.1.3:** a widget guide and update instructions in this README. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#013---2026-12-16)
+- **0.1.2:** free members now get the Macro Regime in the brief, the regime alert and the widget. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#012---2026-12-16)
+- **0.1.1:** answers link straight to each Report, Note and episode, and favour Delphi's latest research. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#011---2026-12-16)
 
 ## What you can do
 
@@ -11,18 +17,14 @@ The official Delphi Digital plugin for Claude. Bring Delphi research into Claude
 | `/delphi-brief` or "Catch me up on Delphi" | Regime, house view and new research you haven't read | Free (house view and watchlist need Pro) |
 | "Send me my Delphi brief every morning" | A daily scheduled brief | Free (Pro sections need Pro) |
 | "Alert me when the macro regime changes" | A daily check that messages you when the regime flips | Free |
-| "Make me a Delphi macro regime widget" | A Home Screen widget for iPhone/iPad (iOS 26.4+) or Android | Free (the five supporting gauges need Pro) |
-
-Free accounts get search, full research reports, the research catch-up and the current Macro Regime. Delphi Pro adds the Watchlist, the House View and the five gauges behind the regime (liquidity, policy, growth, inflation, positioning). See [delphidigital.io](https://delphidigital.io).
+| "Make me a Delphi macro regime widget" | A Home Screen widget for iPhone/iPad (iOS 26.4+) or Android | Free (the five supporting scores need Pro) |
 
 ## Install
 
-1. In Claude (claude.ai or the desktop app), open **Customize → Plugins**.
-2. Choose **Add → Add marketplace** and paste `https://github.com/delphidigital/claude-plugin`.
+1. In Claude (claude.ai or the desktop app), open **Customize → Plugins → Add → Add marketplace** and paste `https://github.com/delphidigital/claude-plugin`.
+2. If you see **Sync automatically** for the marketplace, turn it on. You'll then get new features without doing anything.
 3. Find **Delphi** and click **Install**.
-4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the same Delphi account you use on the website.
-
-That's it. The plugin works in chat on web, desktop and mobile.
+4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the Delphi account you use on the website. If sign-in loops, remove the connector and add it again.
 
 **In Claude Code**, install in one step (Claude Code 2.1.275 or later):
 
@@ -32,11 +34,34 @@ That's it. The plugin works in chat on web, desktop and mobile.
 
 Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
 
-If sign-in loops, remove the connector and add it again. For connector help, see [delphidigital.io/connect](https://delphidigital.io/connect).
+## Widgets
 
-## Widget on your phone
+| Name | What it shows | Plan | Ask Claude |
+|---|---|---|---|
+| Macro Regime | Delphi's market regime (risk-on/risk-off) with its 0–100 score, plus the Liquidity, Policy, Growth, Inflation and Positioning scores | Free (the five scores need Pro) | "Make me a Delphi macro regime widget" |
 
-Ask "make me a Delphi macro regime widget" in any chat. If you asked from a computer, open that chat in the latest Claude app on your phone. Then add the widget from your Home Screen (long-press → Edit → Add Widget → Claude).
+**Getting a widget on your phone**
+
+1. Ask Claude for the widget in any chat (web, desktop or mobile).
+2. Open that chat in the latest Claude app on your phone (iPhone/iPad needs iOS 26.4+; Android is supported).
+3. Long-press your Home Screen → **Edit** → **Add Widget** → **Claude**, and pick it.
+
+Widgets refresh on their own using your Delphi connection. If one stops updating, reconnect Delphi in the plugin's **Connectors** tab.
+
+- **New widgets:** when we release one, update the plugin (see [Getting updates](#getting-updates)), then ask Claude for it by name.
+- **Design updates:** widgets already on your phone don't change when the plugin updates. Ask Claude to rebuild one to get the latest design.
+- **Alerts:** widgets can't send notifications. To be told when the regime flips, ask "Alert me when the macro regime changes".
+
+## Getting updates
+
+- **In Claude:** Customize → Plugins → the Delphi marketplace → **Check for updates**. Not needed if **Sync automatically** is on.
+- **In Claude Code:** run `claude plugin update delphi@delphi-digital`, then `/reload-plugins` in any open session (or restart Claude Code).
+
+See what changed in the [changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md).
+
+## Plans
+
+Free Delphi accounts get search, full research reports, the research catch-up and the current Macro Regime. Delphi Pro adds the Watchlist, the House View and the five scores behind the regime (Liquidity, Policy, Growth, Inflation, Positioning). See [delphidigital.io](https://delphidigital.io); for connector help, see [delphidigital.io/connect](https://delphidigital.io/connect).
 
 ## Not investment advice
 
@@ -46,18 +71,6 @@ Delphi research is for information only and is not personal financial, investmen
 
 The plugin connects Claude to your Delphi account. See Delphi's [privacy policy](https://delphidigital.io/privacy-policy).
 
-## Repository layout
+---
 
-```
-.claude-plugin/marketplace.json   # marketplace listing
-plugins/delphi/
-  .claude-plugin/plugin.json      # plugin manifest
-  .mcp.json                       # Delphi connector (https://delphidigital.io/mcp)
-  skills/
-    delphi-guardrails/            # sourcing, tiers, not-advice rules
-    delphi-research/              # "What does Delphi think about X?"
-    delphi-brief/                 # /delphi-brief, daily brief, regime alert
-    delphi-macro-widget/          # Home Screen widget
-```
-
-To release a change: edit the skills, bump `version` in `plugins/delphi/.claude-plugin/plugin.json`, and push.
+Maintained by Delphi Digital. Developers: see [CONTRIBUTING.md](https://github.com/delphidigital/claude-plugin/blob/main/CONTRIBUTING.md).

@@ -1,0 +1,49 @@
+# Changelog
+
+What's new in the Delphi plugin for Claude. Newest first. To get the latest version, see [Getting updates](README.md#getting-updates).
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
+
+## [0.1.3] - 2026-12-16
+
+### Changed
+- Docs: a widget guide, how to get updates, and this changelog.
+
+## [0.1.2] - 2026-12-16
+
+### Changed
+- Free members now get the current Macro Regime everywhere they already see it on delphidigital.io: in `/delphi-brief`, in "Alert me when the macro regime changes" and in the Macro Regime widget. The five scores behind it (Liquidity, Policy, Growth, Inflation, Positioning) stay Pro.
+
+### Fixed
+- A free account no longer gets told the Macro Regime widget needs Delphi Pro.
+
+## [0.1.1] - 2026-12-16
+
+### Added
+- Install the plugin in Claude Code with one line.
+- The Delphi icon in the plugin list, and a link to Delphi's privacy policy.
+
+### Changed
+- Asking "What does Delphi think about X?" now favours Delphi's latest research, not just the closest match, and shows how a view changed over time with dates.
+- Delphi's own positioning (for example "we'd add when the regime score clears 33") is always attributed to Delphi, never presented as advice to you.
+- The regime-change alert tells you it repeats each day until you ask Claude to re-arm it for the new regime.
+
+### Fixed
+- Answers link each Report, Note and episode to its page on delphidigital.io, and label links an analyst shared from elsewhere as outside sources.
+- `/delphi-brief` no longer claims that Watchlist items have news when Delphi hasn't marked them as updated. (Pro)
+
+## [0.1.0] - 2026-12-16
+
+### Added
+- The Delphi connector: sign in with your Delphi account to use Delphi research in Claude on web, desktop and mobile.
+- Ask "What does Delphi think about X?", "Summarize this Delphi report" or "How has Delphi's view on X changed?" and get answers from Delphi's published research, linked to the reports.
+- `/delphi-brief` or "Catch me up on Delphi": new research you haven't read, plus the regime, House View (Pro) and Watchlist (Pro).
+- "Send me my Delphi brief every morning": a daily brief on a schedule.
+- "Alert me when the macro regime changes": a daily check that messages you when the regime flips.
+- "Make me a Delphi macro regime widget": a Home Screen widget for iPhone, iPad or Android.
+- Ground rules for every answer: Delphi's views attributed and linked, no invented reports, and no buy or sell advice.
+
+[0.1.3]: https://github.com/delphidigital/claude-plugin/compare/v0.1.2...v0.1.3
+[0.1.2]: https://github.com/delphidigital/claude-plugin/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/delphidigital/claude-plugin/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/delphidigital/claude-plugin/releases/tag/v0.1.0

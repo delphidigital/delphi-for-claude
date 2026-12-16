@@ -1,0 +1,84 @@
+# Contributing
+
+How Delphi developers maintain the Delphi plugin marketplace for Claude. The member-facing guide is [README.md](README.md).
+
+## Repo layout
+
+```
+.claude-plugin/marketplace.json     # the marketplace listing ("delphi-digital"); must stay at the repo root
+plugins/<name>/                     # one folder per plugin; today only plugins/delphi/
+  .claude-plugin/plugin.json        # plugin manifest: name, version, privacyPolicyUrl
+  .claude-plugin/icon.png           # listing icon (square PNG, 512–2048 px)
+  .mcp.json                         # the Delphi connector, https://delphidigital.io/mcp
+  README.md                         # identical copy of the root README.md
+  skills/<skill-name>/SKILL.md      # one folder per skill
+CHANGELOG.md                        # member-facing release notes
+```
+
+The `delphi` plugin's skills:
+
+| Skill | Does |
+|---|---|
+| `delphi-guardrails` | Rules every other skill follows: attribution, link patterns, Free vs Pro, no buy/sell advice, connector troubleshooting |
+| `delphi-research` | "What does Delphi think about X?", report summaries, how views changed |
+| `delphi-brief` | `/delphi-brief`, the daily brief, the regime-change alert |
+| `delphi-macro-widget` | The Macro Regime Home Screen widget |
+
+## Skills vs. plugins
+
+Prefer adding a skill to the existing `delphi` plugin. Members get new skills automatically when they update.
+
+A new plugin in the marketplace needs every member to install it by hand. Create one only for something a different audience opts into on purpose. If you do:
+- add a new folder under `plugins/` with its own `.claude-plugin/plugin.json` and `README.md`
+- add an entry to the root `.claude-plugin/marketplace.json`
+- post a member announcement telling people to install it
+
+## Adding a skill
+
+- The folder name equals `name` in the frontmatter (kebab-case).
+- Write the `description` in the third person ("This skill should be used when…") with the phrases members will actually say. Don't overlap another skill's triggers.
+- Write the body in the imperative, under ~2,000 words. Put detail in `references/` next to `SKILL.md`.
+- Name the exact Delphi MCP tools it calls and which response fields to show. Check them against the live connector, not from memory: field names, `type` values and plural/singular forms differ between tools.
+- Say which data is Pro-only and what to do when it's missing. Tiers come from hydra's MCP code (e.g. free accounts can read the `macro_regime` gauge; the other gauges, House View and Watchlist are Pro), so check there when in doubt.
+- Follow `delphi-guardrails`: attribute and link Delphi views using its link patterns, never invent reports, no buy/sell advice.
+
+## Adding a widget
+
+Create a new skill at `plugins/delphi/skills/delphi-<name>-widget/SKILL.md`, using `delphi-macro-widget` as the template.
+
+The skill must:
+- check that Delphi tools are available, and if not, send the member to the plugin's **Connectors** tab
+- load `anthropic-skills:iphone-widget-builder` or `anthropic-skills:android-widget-builder`, and defer to it for building, checks and publishing
+- name the exact Delphi MCP tool(s) and response fields to display, and how to format them (e.g. `latest_100`, not the raw `latest` value)
+- handle Pro-only data: if it's missing, say it's part of Delphi Pro, and offer a free alternative widget (or a free-tier layout) if one exists
+- give the design: the hero value, what small/medium/large each add, color meaning, and a refresh interval matched to how often the data changes
+- link items to their Delphi page URLs and follow `delphi-guardrails`
+
+Constraints: one connector per widget (Delphi), no notifications, no settings screen, refresh on a schedule or by tapping refresh.
+
+Test: build it from a free and a Pro account, place it on a real phone, and confirm it refreshes the next day.
+
+Docs: add a row to the README's widgets table and a CHANGELOG entry ("Added: <Name> widget", with "(Pro)" if it needs Pro).
+
+## Versioning
+
+Semantic versioning, in `plugins/delphi/.claude-plugin/plugin.json`:
+- **Patch** (0.1.x): wording and docs fixes.
+- **Minor** (0.x.0): a new skill or widget.
+- **Major** (x.0.0): a removed skill or a breaking change.
+
+Every plugin change must bump the version, or members won't receive it.
+
+## Release checklist
+
+1. Bump `version` in `plugins/delphi/.claude-plugin/plugin.json`.
+2. Add a CHANGELOG entry (and its compare link at the bottom). Update "What's new" (and the widgets table, if relevant) in `README.md`, then copy it to `plugins/delphi/README.md` so the two stay identical.
+3. Validate:
+   ```
+   claude plugin validate plugins/delphi/.claude-plugin/plugin.json
+   claude plugin validate .claude-plugin/marketplace.json
+   cmp README.md plugins/delphi/README.md
+   ```
+4. Test the changed skills on a free and a Pro Delphi account.
+5. Commit, tag `vX.Y.Z`, and push the branch and the tag.
+6. Post the member announcement: "Update the Delphi plugin (Customize → Plugins → Check for updates), then ask Claude to …"
