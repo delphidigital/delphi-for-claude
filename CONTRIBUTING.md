@@ -72,6 +72,8 @@ Every plugin change must bump the version, or members won't receive it.
 
 Keep `plugin.json` to keys Claude recognises. Claude strips any other key and shows members a "with warnings" badge on the marketplace. `privacyPolicyUrl` is one of these, so the privacy link lives in the README's Privacy section, which `claude plugin validate` also accepts.
 
+A release that changes `plugin.json` beyond `version`, or `.mcp.json`, makes Claude show members a notice after they update ("Executable files or settings may differ from the version you were using"). Releases that only change skills, docs and `version` sync with no notice. Avoid manifest changes you don't need, and mention it in the announcement when you do.
+
 Members don't receive updates on their own. Claude's **Sync automatically** needs the Claude GitHub App to have access to this repository, and members can't grant that, so they update only when they click **Check for updates**. Announce every release that changes what members see.
 
 ## Release checklist
