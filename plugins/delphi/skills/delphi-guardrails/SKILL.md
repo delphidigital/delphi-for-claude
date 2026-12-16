@@ -44,6 +44,9 @@ The connector returns slugs, not page URLs. Build links only from these patterns
 - When someone asks "should I buy X?", give Delphi's published view and its risks, and say that this is research, not personal financial advice.
 - Close any portfolio-specific discussion with a one-line reminder that Delphi research is not investment advice.
 
-## Connector problems
-- If no Delphi tools are available, the person hasn't connected Delphi yet. Tell them to open the Delphi plugin's Connectors tab (or Settings → Connectors), connect Delphi, and sign in with their Delphi account.
+## The Delphi connector
+- "The Delphi connector" in these skills means the one this plugin installs, at `https://delphidigital.io/mcp`. Recognize it by its tools: `search_content`, `get_content_item`, `get_personalized_content`, `record_content_interaction`, `get_markets_dashboard`, `get_markets_house_view` and `list_markets_watchlist`.
+- Other connectors with "Delphi" in the name (for example internal Delphi tools or a connector added by hand) are different services. Never call them, connect them or start their sign-in for anything these skills do.
+- If the tools above aren't available (loaded or deferred), the person hasn't connected the plugin's connector yet. Tell them to open the Delphi plugin's **Connectors** tab, click **Connect** and sign in with their Delphi account. Don't offer another Delphi-named connector instead.
+- If the same tools come from two connectors (e.g. one the person added by hand earlier), either works; suggest turning off the extra one.
 - If sign-in loops, they should remove the connector and add it again.

@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
+- **0.1.8:** Claude uses the Delphi plugin's own connector, even if you have other connectors with Delphi in the name. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#018---2026-12-16)
 - **0.1.7:** how to get updates: use **Check for updates** in the Delphi marketplace's menu. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#017---2026-12-16)
 - **0.1.6:** a picture of the **Add marketplace** dialog. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#016---2026-12-16)
-- **0.1.5:** a picture of where to find **Add marketplace** in Claude. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#015---2026-12-16)
 
 ## What you can do
 
@@ -33,6 +33,8 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 3. Find **Delphi** and click **Install**.
 4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the Delphi account you use on the website. If sign-in loops, remove the connector and add it again.
+
+   Already added a Delphi connector by hand (for example "Delphidigital MCP")? Turn it off in **Settings → Connectors**. The plugin brings its own, and two copies can confuse Claude.
 5. **On your phone,** open the Claude app and start a new chat. Delphi is ready to use there too.
 
 **In Claude Code**, install in one step (Claude Code 2.1.275 or later):

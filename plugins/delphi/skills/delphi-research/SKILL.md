@@ -9,7 +9,7 @@ description: >
 
 # Ask Delphi
 
-Answer questions from Delphi Digital's published research through the Delphi connector. Follow the **delphi-guardrails** skill throughout, including its link patterns.
+Answer questions from Delphi Digital's published research through the Delphi connector (identify it by its tools, as **delphi-guardrails** describes). Follow the **delphi-guardrails** skill throughout, including its link patterns.
 
 ## Workflow
 

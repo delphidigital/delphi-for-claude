@@ -28,13 +28,13 @@ Write it in this order, short enough to read in under two minutes:
 Skip any Pro section that's unavailable, and say once at the end that the Watchlist, House View and supporting gauges are part of Delphi Pro.
 
 ## Daily brief on a schedule
-When the person asks for the brief every day (or weekly), create a scheduled task with the session's scheduling tools. Its prompt is a standalone instruction to produce the Delphi brief as described above, using the Delphi connector. Ask what time they want it, in their time zone if it isn't known. Keep the instruction free of anything the person has said privately.
+When the person asks for the brief every day (or weekly), create a scheduled task with the session's scheduling tools. Its prompt is a standalone instruction to produce the Delphi brief as described above, using the Delphi connector at `https://delphidigital.io/mcp` (the one with `get_personalized_content` and `get_markets_dashboard`), not any other Delphi-named connector. Ask what time they want it, in their time zone if it isn't known. Keep the instruction free of anything the person has said privately.
 
 ## Regime-change alert
 Phone widgets can't send notifications, so a scheduled check covers this. The dashboard returns only the latest value, with no previous label or history, so the task carries the regime it watches:
 1. Call `get_markets_dashboard` now and read the `macro_regime` gauge's `label.value`.
 2. Create a daily scheduled task (after the regime's daily update, e.g. mid-morning US Eastern) whose prompt says:
-   - Call `get_markets_dashboard` from the Delphi connector.
+   - Call `get_markets_dashboard` from the Delphi connector at `https://delphidigital.io/mcp`, not any other Delphi-named connector.
    - Compare the `macro_regime` gauge's `label.value` with **<current label, written in>**.
    - If it's the same, end quietly with a one-line note and send no notification-worthy summary.
    - If it changed, send a short alert: old and new regime in words, `latest_100.value` out of 100 with its date, and each other gauge that comes back (Pro) with its `latest_100.value` and its own date. Link https://delphidigital.io/markets. Say that this alert repeats daily until it's re-armed for the new regime.

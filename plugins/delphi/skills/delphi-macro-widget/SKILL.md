@@ -11,9 +11,9 @@ description: >
 Builds a phone Home Screen widget showing Delphi's Macro Regime from the Delphi connector. Follow the **delphi-guardrails** skill throughout. Every member gets the Macro Regime; the five supporting gauges are part of Delphi Pro.
 
 ## Before building
-1. If no Delphi tools are available (loaded or deferred), tell the person to connect Delphi from the plugin's Connectors tab and stop.
+1. Find the Delphi connector by its tools, as **delphi-guardrails** describes (not by a connector name containing "Delphi"). If its tools aren't available (loaded or deferred), tell the person to connect it from the Delphi plugin's **Connectors** tab and stop.
 2. Load the built-in widget skill for their device: `anthropic-skills:iphone-widget-builder` for iPhone/iPad, `anthropic-skills:android-widget-builder` for Android. Follow it fully; its steps, checks, connector flow and publishing rules take precedence. This skill only adds what to show and how to read the data.
-3. The widget uses ONE connector, Delphi. Its data call is `get_markets_dashboard` (no arguments).
+3. The widget uses ONE connector: the Delphi connector at `https://delphidigital.io/mcp`. Its data call is `get_markets_dashboard` (no arguments). Never pick another Delphi-named connector for the widget.
 4. Call `get_markets_dashboard` once now.
    - If it returns only `macro_regime`, the person is on a free account: build the regime-only design (small, or medium without component rows), and mention once that the supporting gauges are part of Delphi Pro (https://delphidigital.io).
    - If `macro_regime` is missing or the call fails, it's a connector or data problem, not the tier: say so and stop.
