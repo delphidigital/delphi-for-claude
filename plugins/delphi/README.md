@@ -4,8 +4,8 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
+- **0.1.11:** no more "1 with warnings" on the Delphi marketplace, and the exact steps to get updates. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0111---2026-12-16)
 - **0.1.10:** the plugin's home is now [delphi-for-claude](https://github.com/delphidigital/delphi-for-claude); Claude shows it as "From delphi-for-claude". [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0110---2026-12-16)
-- **0.1.9:** the Macro Regime widget always shows the live score from Delphi Markets, plus a step-by-step widget example. Built a widget before? Ask Claude to rebuild it. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#019---2026-12-16)
 - **0.1.7:** how to get updates: use **Check for updates** in the delphi-for-claude marketplace's menu. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#017---2026-12-16)
 
 ## What you can do
@@ -73,7 +73,7 @@ Widgets refresh on their own using your Delphi connection. If one stops updating
 
 ## Getting updates
 
-- **In Claude:** Customize → Plugins → open the **delphi-for-claude** marketplace's menu → **Check for updates**. Do this when we announce a new version, or any time you want the latest.
+- **In Claude:** open **Customize → Plugins → Add → Manage marketplaces**. On **delphi-for-claude**, open the **⋯** menu and click **Check for updates**. Do this when we announce a new version, or any time you want the latest. The Delphi plugin's **Files** tab shows which version you have.
 - **In Claude Code:** run `claude plugin update delphi@delphi-digital`, then `/reload-plugins` in any open session (or restart Claude Code).
 
 See what changed in the [changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md).

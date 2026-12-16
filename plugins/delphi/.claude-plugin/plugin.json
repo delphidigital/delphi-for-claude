@@ -1,13 +1,12 @@
 {
   "name": "delphi",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Delphi Digital research in Claude: ask what Delphi thinks about any topic, get a catch-up brief, and track the Macro Regime with a Home Screen widget.",
   "author": {
     "name": "Delphi Digital",
     "url": "https://delphidigital.io"
   },
   "homepage": "https://delphidigital.io/connect",
-  "privacyPolicyUrl": "https://delphidigital.io/privacy-policy",
   "license": "MIT",
   "keywords": [
     "delphi",

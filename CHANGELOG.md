@@ -4,6 +4,14 @@ What's new in the Delphi plugin for Claude. Newest first. To get the latest vers
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.11] - 2026-12-16
+
+### Fixed
+- The Delphi marketplace no longer syncs with a warning ("1 with warnings"). The plugin listed its privacy policy in a field Claude doesn't read; the link stays in the README.
+
+### Changed
+- Getting updates gives the exact steps: Add → Manage marketplaces → delphi-for-claude → ⋯ → Check for updates.
+
 ## [0.1.10] - 2026-12-16
 
 ### Changed
@@ -85,6 +93,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - "Make me a Delphi macro regime widget": a Home Screen widget for iPhone, iPad or Android.
 - Ground rules for every answer: Delphi's views attributed and linked, no invented reports, and no buy or sell advice.
 
+[0.1.11]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.10...v0.1.11
 [0.1.10]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.9...v0.1.10
 [0.1.9]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.7...v0.1.8

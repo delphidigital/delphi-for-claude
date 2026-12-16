@@ -7,7 +7,7 @@ How Delphi developers maintain the Delphi plugin marketplace for Claude. The mem
 ```
 .claude-plugin/marketplace.json     # the marketplace listing ("delphi-digital"); must stay at the repo root
 plugins/<name>/                     # one folder per plugin; today only plugins/delphi/
-  .claude-plugin/plugin.json        # plugin manifest: name, version, privacyPolicyUrl
+  .claude-plugin/plugin.json        # plugin manifest: name, version, description
   .claude-plugin/icon.png           # listing icon (square PNG, 512–2048 px)
   .mcp.json                         # the Delphi connector, https://delphidigital.io/mcp
   README.md                         # identical copy of the root README.md
@@ -70,6 +70,8 @@ Semantic versioning, in `plugins/delphi/.claude-plugin/plugin.json`:
 
 Every plugin change must bump the version, or members won't receive it.
 
+Keep `plugin.json` to keys Claude recognises. Claude strips any other key and shows members a "with warnings" badge on the marketplace. `privacyPolicyUrl` is one of these, so the privacy link lives in the README's Privacy section, which `claude plugin validate` also accepts.
+
 Members don't receive updates on their own. Claude's **Sync automatically** needs the Claude GitHub App to have access to this repository, and members can't grant that, so they update only when they click **Check for updates**. Announce every release that changes what members see.
 
 ## Release checklist
@@ -84,4 +86,5 @@ Members don't receive updates on their own. Claude's **Sync automatically** need
    ```
 4. Test the changed skills on a free and a Pro Delphi account.
 5. Commit, tag `vX.Y.Z`, and push the branch and the tag.
-6. Post the member announcement: "Update the Delphi plugin (Customize → Plugins → the delphi-for-claude marketplace's menu → Check for updates), then ask Claude to …"
+6. In Claude, run **Check for updates** (Add → Manage marketplaces → delphi-for-claude → ⋯) and confirm it syncs with no warnings and **Files** shows the new version.
+7. Post the member announcement: "Update the Delphi plugin (Customize → Plugins → Add → Manage marketplaces → delphi-for-claude → ⋯ → Check for updates), then ask Claude to …"
