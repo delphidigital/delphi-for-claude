@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
-- **0.1.9:** the Macro Regime widget always shows the live score from Delphi Markets, plus a step-by-step widget example. Built a widget before? Ask Claude to rebuild it. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#019---2026-12-16)
-- **0.1.8:** Claude uses the Delphi plugin's own connector, even if you have other connectors with Delphi in the name. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#018---2026-12-16)
-- **0.1.7:** how to get updates: use **Check for updates** in the Delphi marketplace's menu. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#017---2026-12-16)
+- **0.1.10:** the plugin's home is now [delphi-for-claude](https://github.com/delphidigital/delphi-for-claude); Claude shows it as "From delphi-for-claude". [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0110---2026-12-16)
+- **0.1.9:** the Macro Regime widget always shows the live score from Delphi Markets, plus a step-by-step widget example. Built a widget before? Ask Claude to rebuild it. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#019---2026-12-16)
+- **0.1.7:** how to get updates: use **Check for updates** in the delphi-for-claude marketplace's menu. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#017---2026-12-16)
 
 ## What you can do
 
@@ -25,11 +25,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 1. On your computer, in Claude (claude.ai or the desktop app), open **Customize → Plugins → Add → Add marketplace**.
 
-   <img src="https://raw.githubusercontent.com/delphidigital/claude-plugin/main/docs/images/add-marketplace.png" alt="The Add button on Claude's Plugins page, opened to show Add marketplace at the bottom of the menu" width="260">
+   <img src="https://raw.githubusercontent.com/delphidigital/delphi-for-claude/main/docs/images/add-marketplace.png" alt="The Add button on Claude's Plugins page, opened to show Add marketplace at the bottom of the menu" width="260">
 
-2. Paste `https://github.com/delphidigital/claude-plugin` as the URL and click **Sync**. Leave **Sync automatically** off: it needs the Claude GitHub App to have access to this repository, which only Delphi can grant. You'll get updates with **Check for updates** instead (see [Getting updates](#getting-updates)).
-
-   <img src="https://raw.githubusercontent.com/delphidigital/claude-plugin/main/docs/images/add-marketplace-dialog.png" alt="The Add marketplace dialog with the Delphi repository URL filled in and the Sync button" width="420">
+2. Paste `https://github.com/delphidigital/delphi-for-claude` as the URL and click **Sync**. Leave **Sync automatically** off: it needs the Claude GitHub App to have access to this repository, which only Delphi can grant. You'll get updates with **Check for updates** instead (see [Getting updates](#getting-updates)).
 
 3. Find **Delphi** and click **Install**.
 4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the Delphi account you use on the website. If sign-in loops, remove the connector and add it again.
@@ -38,7 +36,7 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 **In Claude Code**, install in one step (Claude Code 2.1.275 or later):
 
 ```
-/plugin install delphi --marketplace delphidigital/claude-plugin
+/plugin install delphi --marketplace delphidigital/delphi-for-claude
 ```
 
 Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
@@ -56,7 +54,7 @@ Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
 
 3. When it's ready, Claude shows a **Delphi Macro Regime** widget card. Tap **Allow** so the widget can refresh from your Delphi connection.
 
-   <img src="https://raw.githubusercontent.com/delphidigital/claude-plugin/main/docs/images/widget-step-allow.png" alt="The Delphi Macro Regime widget card with This widget needs your permission and an Allow button" width="300">
+   <img src="https://raw.githubusercontent.com/delphidigital/delphi-for-claude/main/docs/images/widget-step-allow.png" alt="The Delphi Macro Regime widget card with This widget needs your permission and an Allow button" width="300">
 
 4. Long-press an empty spot on your Home Screen → **Edit** → **Add Widget**. Search for **Claude**, tap it, swipe to the size you want, and tap **Add Widget**.
 5. If the new widget doesn't show the regime yet, long-press it → **Edit Widget** → **Widget**, and choose **Delphi Macro Regime**.
@@ -75,10 +73,10 @@ Widgets refresh on their own using your Delphi connection. If one stops updating
 
 ## Getting updates
 
-- **In Claude:** Customize → Plugins → open the Delphi marketplace's menu → **Check for updates**. Do this when we announce a new version, or any time you want the latest.
+- **In Claude:** Customize → Plugins → open the **delphi-for-claude** marketplace's menu → **Check for updates**. Do this when we announce a new version, or any time you want the latest.
 - **In Claude Code:** run `claude plugin update delphi@delphi-digital`, then `/reload-plugins` in any open session (or restart Claude Code).
 
-See what changed in the [changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md).
+See what changed in the [changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md).
 
 ## Plans
 
@@ -94,4 +92,4 @@ The plugin connects Claude to your Delphi account. See Delphi's [privacy policy]
 
 ---
 
-Maintained by Delphi Digital. Developers: see [CONTRIBUTING.md](https://github.com/delphidigital/claude-plugin/blob/main/CONTRIBUTING.md).
+Maintained by Delphi Digital. Developers: see [CONTRIBUTING.md](https://github.com/delphidigital/delphi-for-claude/blob/main/CONTRIBUTING.md).

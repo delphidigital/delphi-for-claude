@@ -84,4 +84,4 @@ Members don't receive updates on their own. Claude's **Sync automatically** need
    ```
 4. Test the changed skills on a free and a Pro Delphi account.
 5. Commit, tag `vX.Y.Z`, and push the branch and the tag.
-6. Post the member announcement: "Update the Delphi plugin (Customize → Plugins → the Delphi marketplace's menu → Check for updates), then ask Claude to …"
+6. Post the member announcement: "Update the Delphi plugin (Customize → Plugins → the delphi-for-claude marketplace's menu → Check for updates), then ask Claude to …"

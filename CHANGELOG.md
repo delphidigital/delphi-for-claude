@@ -4,6 +4,11 @@ What's new in the Delphi plugin for Claude. Newest first. To get the latest vers
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.10] - 2026-12-16
+
+### Changed
+- The plugin's home moved to https://github.com/delphidigital/delphi-for-claude, so Claude lists it as "From delphi-for-claude". Links to the old address redirect.
+
 ## [0.1.9] - 2026-12-16
 
 ### Fixed
@@ -80,13 +85,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - "Make me a Delphi macro regime widget": a Home Screen widget for iPhone, iPad or Android.
 - Ground rules for every answer: Delphi's views attributed and linked, no invented reports, and no buy or sell advice.
 
-[0.1.9]: https://github.com/delphidigital/claude-plugin/compare/v0.1.8...v0.1.9
-[0.1.8]: https://github.com/delphidigital/claude-plugin/compare/v0.1.7...v0.1.8
-[0.1.7]: https://github.com/delphidigital/claude-plugin/compare/v0.1.6...v0.1.7
-[0.1.6]: https://github.com/delphidigital/claude-plugin/compare/v0.1.5...v0.1.6
-[0.1.5]: https://github.com/delphidigital/claude-plugin/compare/v0.1.4...v0.1.5
-[0.1.4]: https://github.com/delphidigital/claude-plugin/compare/v0.1.3...v0.1.4
-[0.1.3]: https://github.com/delphidigital/claude-plugin/compare/v0.1.2...v0.1.3
-[0.1.2]: https://github.com/delphidigital/claude-plugin/compare/v0.1.1...v0.1.2
-[0.1.1]: https://github.com/delphidigital/claude-plugin/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/delphidigital/claude-plugin/releases/tag/v0.1.0
+[0.1.10]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.9...v0.1.10
+[0.1.9]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.8...v0.1.9
+[0.1.8]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.7...v0.1.8
+[0.1.7]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.6...v0.1.7
+[0.1.6]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.5...v0.1.6
+[0.1.5]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.4...v0.1.5
+[0.1.4]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.3...v0.1.4
+[0.1.3]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.2...v0.1.3
+[0.1.2]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/delphidigital/delphi-for-claude/releases/tag/v0.1.0
