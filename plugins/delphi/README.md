@@ -18,11 +18,19 @@ Delphi Pro adds the Watchlist, the House View and the current Macro Regime. Free
 ## Install
 
 1. In Claude (claude.ai or the desktop app), open **Customize → Plugins**.
-2. Choose **Add → Add marketplace** and paste this repository's URL.
+2. Choose **Add → Add marketplace** and paste `https://github.com/delphidigital/claude-plugin`.
 3. Find **Delphi** and click **Install**.
 4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the same Delphi account you use on the website.
 
 That's it. The plugin works in chat on web, desktop and mobile.
+
+**In Claude Code**, install in one step (Claude Code 2.1.275 or later):
+
+```
+/plugin install delphi --marketplace delphidigital/claude-plugin
+```
+
+Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
 
 If sign-in loops, remove the connector and add it again. For connector help, see [delphidigital.io/connect](https://delphidigital.io/connect).
 
@@ -33,6 +41,10 @@ Ask "make me a Delphi macro regime widget" in any chat. If you asked from a comp
 ## Not investment advice
 
 Delphi research is for information only and is not personal financial, investment or trading advice.
+
+## Privacy
+
+The plugin connects Claude to your Delphi account. See Delphi's [privacy policy](https://delphidigital.io/privacy-policy).
 
 ## Repository layout
 
