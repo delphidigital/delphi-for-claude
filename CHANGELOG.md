@@ -4,6 +4,11 @@ What's new in the Delphi plugin for Claude. Newest first. To get the latest vers
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.7] - 2026-12-16
+
+### Fixed
+- The install steps no longer tell you to turn on **Sync automatically**. It only works when the Claude GitHub App has access to this repository, which members can't grant. To update, use **Check for updates** in the Delphi marketplace's menu.
+
 ## [0.1.6] - 2026-12-16
 
 ### Changed
@@ -58,6 +63,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - "Make me a Delphi macro regime widget": a Home Screen widget for iPhone, iPad or Android.
 - Ground rules for every answer: Delphi's views attributed and linked, no invented reports, and no buy or sell advice.
 
+[0.1.7]: https://github.com/delphidigital/claude-plugin/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/delphidigital/claude-plugin/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/delphidigital/claude-plugin/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/delphidigital/claude-plugin/compare/v0.1.3...v0.1.4

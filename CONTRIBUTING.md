@@ -70,6 +70,8 @@ Semantic versioning, in `plugins/delphi/.claude-plugin/plugin.json`:
 
 Every plugin change must bump the version, or members won't receive it.
 
+Members don't receive updates on their own. Claude's **Sync automatically** needs the Claude GitHub App to have access to this repository, and members can't grant that, so they update only when they click **Check for updates**. Announce every release that changes what members see.
+
 ## Release checklist
 
 1. Bump `version` in `plugins/delphi/.claude-plugin/plugin.json`.
@@ -82,4 +84,4 @@ Every plugin change must bump the version, or members won't receive it.
    ```
 4. Test the changed skills on a free and a Pro Delphi account.
 5. Commit, tag `vX.Y.Z`, and push the branch and the tag.
-6. Post the member announcement: "Update the Delphi plugin (Customize → Plugins → Check for updates), then ask Claude to …"
+6. Post the member announcement: "Update the Delphi plugin (Customize → Plugins → the Delphi marketplace's menu → Check for updates), then ask Claude to …"

@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
-- **0.1.6:** the install steps show where to turn on **Sync automatically**, so updates arrive on their own. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#016---2026-12-16)
+- **0.1.7:** how to get updates: use **Check for updates** in the Delphi marketplace's menu. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#017---2026-12-16)
+- **0.1.6:** a picture of the **Add marketplace** dialog. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#016---2026-12-16)
 - **0.1.5:** a picture of where to find **Add marketplace** in Claude. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#015---2026-12-16)
-- **0.1.4:** clearer install steps: install from a computer first, then use Delphi on your phone. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#014---2026-12-16)
 
 ## What you can do
 
@@ -27,9 +27,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
    <img src="https://raw.githubusercontent.com/delphidigital/claude-plugin/main/docs/images/add-marketplace.png" alt="The Add button on Claude's Plugins page, opened to show Add marketplace at the bottom of the menu" width="260">
 
-2. Paste `https://github.com/delphidigital/claude-plugin` as the URL. Turn on **Sync automatically** (it starts off) so you get new features without doing anything. Then click **Sync**.
+2. Paste `https://github.com/delphidigital/claude-plugin` as the URL and click **Sync**. Leave **Sync automatically** off: it needs the Claude GitHub App to have access to this repository, which only Delphi can grant. You'll get updates with **Check for updates** instead (see [Getting updates](#getting-updates)).
 
-   <img src="https://raw.githubusercontent.com/delphidigital/claude-plugin/main/docs/images/add-marketplace-dialog.png" alt="The Add marketplace dialog with the Delphi repository URL filled in, the Sync automatically switch, and the Sync button" width="420">
+   <img src="https://raw.githubusercontent.com/delphidigital/claude-plugin/main/docs/images/add-marketplace-dialog.png" alt="The Add marketplace dialog with the Delphi repository URL filled in and the Sync button" width="420">
 
 3. Find **Delphi** and click **Install**.
 4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the Delphi account you use on the website. If sign-in loops, remove the connector and add it again.
@@ -63,7 +63,7 @@ Widgets refresh on their own using your Delphi connection. If one stops updating
 
 ## Getting updates
 
-- **In Claude:** if you turned on **Sync automatically** when adding the marketplace, updates arrive on their own. Otherwise: Customize → Plugins → the Delphi marketplace → **Check for updates**.
+- **In Claude:** Customize → Plugins → open the Delphi marketplace's menu → **Check for updates**. Do this when we announce a new version, or any time you want the latest.
 - **In Claude Code:** run `claude plugin update delphi@delphi-digital`, then `/reload-plugins` in any open session (or restart Claude Code).
 
 See what changed in the [changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md).
