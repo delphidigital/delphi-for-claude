@@ -1,0 +1,18 @@
+{
+  "name": "delphi-digital",
+  "owner": {
+    "name": "Delphi Digital",
+    "url": "https://delphidigital.io"
+  },
+  "metadata": {
+    "description": "Delphi Digital's plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "delphi",
+      "source": "./plugins/delphi",
+      "description": "Delphi Digital research in Claude: ask what Delphi thinks about any topic, get a catch-up brief, and track the Macro Regime with a Home Screen widget.",
+      "category": "finance"
+    }
+  ]
+}
