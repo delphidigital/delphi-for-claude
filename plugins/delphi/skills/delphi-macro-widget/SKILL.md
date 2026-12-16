@@ -17,8 +17,9 @@ Builds a phone Home Screen widget showing Delphi's Macro Regime from the Delphi 
 4. Call `get_markets_dashboard` once now. If the `macro_regime` gauge is missing, the person doesn't have Delphi Pro: say so, link https://delphidigital.io, and offer a widget of the latest unread research (`get_personalized_content`) instead.
 
 ## Reading `get_markets_dashboard`
-The response has `gauges`, a list. Each gauge has `key`, `name`, `frequency`, `latest` and `latest_100`.
+The response has `gauges`, a list, and `generated_at`. Each gauge has `key`, `name`, `frequency`, `latest`, `latest_100` and `components`.
 - **Display `latest_100.value`** (0–100), rounded to a whole number. `latest.value` is the raw value (often a z-score) and is not for display.
+- `components` are a gauge's inputs, with raw `latest` values only. Don't show them.
 - `macro_regime` is the hero:
   - `label.value` is the regime (`risk_off`, `risk_on`, …). Show it as words ("Risk-off").
   - `label4.value` is a finer 4-state label. Show it as a sub-label when it differs from `label`.
@@ -32,7 +33,7 @@ The response has `gauges`, a list. Each gauge has `key`, `name`, `frequency`, `l
 - Color by meaning: risk-off is muted red/coral, risk-on is green, near-neutral is gray. Pair the color with the word so it reads on tinted Home Screens.
 - Small: regime + score + track. Medium: add the five component rows (name + score, aligned digits). Large: add each component as a short bar on a shared 0–100 axis.
 - Refresh button in medium and larger. Refresh every few hours: the regime updates daily.
-- No buy/sell wording.
+- No buy/sell wording. If the widget skill supports a tap link, point it at https://delphidigital.io/markets.
 
 ## After building
 Mention in one line that widgets can't send notifications, and that the person can ask for a regime-change alert (the delphi-brief skill) to be told when the regime flips.
