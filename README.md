@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
+- **0.1.9:** the Macro Regime widget always shows the live score from Delphi Markets, plus a step-by-step widget example. Built a widget before? Ask Claude to rebuild it. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#019---2026-12-16)
 - **0.1.8:** Claude uses the Delphi plugin's own connector, even if you have other connectors with Delphi in the name. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#018---2026-12-16)
 - **0.1.7:** how to get updates: use **Check for updates** in the Delphi marketplace's menu. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#017---2026-12-16)
-- **0.1.6:** a picture of the **Add marketplace** dialog. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#016---2026-12-16)
 
 ## What you can do
 
@@ -33,8 +33,6 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 3. Find **Delphi** and click **Install**.
 4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the Delphi account you use on the website. If sign-in loops, remove the connector and add it again.
-
-   Already added a Delphi connector by hand (for example "Delphidigital MCP")? Turn it off in **Settings → Connectors**. The plugin brings its own, and two copies can confuse Claude.
 5. **On your phone,** open the Claude app and start a new chat. Delphi is ready to use there too.
 
 **In Claude Code**, install in one step (Claude Code 2.1.275 or later):
@@ -51,11 +49,23 @@ Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
 |---|---|---|---|
 | Macro Regime | Delphi's market regime (risk-on/risk-off) with its 0–100 score, plus the Liquidity, Policy, Growth, Inflation and Positioning scores | Free (the five scores need Pro) | "Make me a Delphi macro regime widget" |
 
-**Getting a widget on your phone**
+**Example: the Macro Regime widget on an iPhone**
 
-1. Install the plugin from a computer first (see [Install](#install)). Then ask Claude for the widget in any chat (web, desktop or mobile).
-2. Open that chat in the latest Claude app on your phone (iPhone/iPad needs iOS 26.4+; Android is supported).
-3. Long-press your Home Screen → **Edit** → **Add Widget** → **Claude**, and pick it.
+1. Install the plugin from a computer first (see [Install](#install)). Then, in the Claude app on your phone, start a new chat and ask: **Make me a Delphi macro regime widget**. You can also ask on the web or desktop and then open that chat on your phone.
+2. Claude asks to use your Delphi connector once to build the widget. Tap **Yes, go ahead**.
+
+3. When it's ready, Claude shows a **Delphi Macro Regime** widget card. Tap **Allow** so the widget can refresh from your Delphi connection.
+
+   <img src="https://raw.githubusercontent.com/delphidigital/claude-plugin/main/docs/images/widget-step-allow.png" alt="The Delphi Macro Regime widget card with This widget needs your permission and an Allow button" width="300">
+
+4. Long-press an empty spot on your Home Screen → **Edit** → **Add Widget**. Search for **Claude**, tap it, swipe to the size you want, and tap **Add Widget**.
+5. If the new widget doesn't show the regime yet, long-press it → **Edit Widget** → **Widget**, and choose **Delphi Macro Regime**.
+
+**Change the size later:** long-press the widget and pick a size from the icons at the top of the menu. Larger sizes add the five supporting scores (Pro).
+
+On Android, step 4 is instead: long-press the Home Screen → **Widgets** → **Claude**, then drag the widget onto your Home Screen.
+
+The iPhone or iPad needs iOS 26.4 or later and the latest Claude app.
 
 Widgets refresh on their own using your Delphi connection. If one stops updating, reconnect Delphi in the plugin's **Connectors** tab.
 

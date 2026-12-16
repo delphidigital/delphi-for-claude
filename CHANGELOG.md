@@ -4,6 +4,15 @@ What's new in the Delphi plugin for Claude. Newest first. To get the latest vers
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.9] - 2026-12-16
+
+### Fixed
+- The Macro Regime widget always shows the live regime and score from Delphi Markets (the same number as delphidigital.io/markets). A widget could previously show a score taken from the latest research note, which can be days old. If you built the widget before, ask Claude to rebuild it.
+
+### Changed
+- A step-by-step example of adding the Macro Regime widget to an iPhone, including how to pick it and change its size.
+- The install notes no longer mention turning off a hand-added Delphi connector, since none was ever offered to members.
+
 ## [0.1.8] - 2026-12-16
 
 ### Fixed
@@ -71,6 +80,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - "Make me a Delphi macro regime widget": a Home Screen widget for iPhone, iPad or Android.
 - Ground rules for every answer: Delphi's views attributed and linked, no invented reports, and no buy or sell advice.
 
+[0.1.9]: https://github.com/delphidigital/claude-plugin/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/delphidigital/claude-plugin/compare/v0.1.7...v0.1.8
 [0.1.7]: https://github.com/delphidigital/claude-plugin/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/delphidigital/claude-plugin/compare/v0.1.5...v0.1.6
