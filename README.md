@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
+- **0.1.5:** a picture of where to find **Add marketplace** in Claude. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#015---2026-12-16)
 - **0.1.4:** clearer install steps: install from a computer first, then use Delphi on your phone. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#014---2026-12-16)
 - **0.1.3:** a widget guide and update instructions in this README. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#013---2026-12-16)
-- **0.1.2:** free members now get the Macro Regime in the brief, the regime alert and the widget. [Changelog](https://github.com/delphidigital/claude-plugin/blob/main/CHANGELOG.md#012---2026-12-16)
 
 ## What you can do
 
@@ -24,6 +24,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 **Install from a computer first.** You can't add plugins from the Claude phone app. Install and connect Delphi once at claude.ai or in the desktop app, and it then works in the phone app too.
 
 1. On your computer, in Claude (claude.ai or the desktop app), open **Customize → Plugins → Add → Add marketplace** and paste `https://github.com/delphidigital/claude-plugin`.
+
+   <img src="https://raw.githubusercontent.com/delphidigital/claude-plugin/main/docs/images/add-marketplace.png" alt="The Add button on Claude's Plugins page, opened to show Add marketplace at the bottom of the menu" width="260">
+
 2. If you see **Sync automatically** for the marketplace, turn it on. You'll then get new features without doing anything.
 3. Find **Delphi** and click **Install**.
 4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the Delphi account you use on the website. If sign-in loops, remove the connector and add it again.

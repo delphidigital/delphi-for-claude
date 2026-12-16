@@ -13,6 +13,7 @@ plugins/<name>/                     # one folder per plugin; today only plugins/
   README.md                         # identical copy of the root README.md
   skills/<skill-name>/SKILL.md      # one folder per skill
 CHANGELOG.md                        # member-facing release notes
+docs/images/                        # README images; link them by raw.githubusercontent.com URL so both README copies show them
 ```
 
 The `delphi` plugin's skills:
