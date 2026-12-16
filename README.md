@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
+- **0.1.13:** pictures of the Macro Regime widget in each size. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0113---2026-12-16)
 - **0.1.12:** corrected plans: in Claude, the Macro Regime, its widget and its alert are part of Delphi Pro. Plus pictures of where to check for updates. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0112---2026-12-16)
 - **0.1.11:** no more "1 with warnings" on the Delphi marketplace, and the exact steps to get updates. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0111---2026-12-16)
-- **0.1.10:** the plugin's home is now [delphi-for-claude](https://github.com/delphidigital/delphi-for-claude); Claude shows it as "From delphi-for-claude". [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0110---2026-12-16)
 
 ## What you can do
 
@@ -46,6 +46,10 @@ Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
 | Name | What it shows | Plan | Ask Claude |
 |---|---|---|---|
 | Macro Regime | Delphi's market regime (risk-on/risk-off) with its 0–100 score, plus the Liquidity, Policy, Growth, Inflation and Positioning scores | Pro | "Make me a Delphi macro regime widget" |
+
+<img src="https://raw.githubusercontent.com/delphidigital/delphi-for-claude/main/docs/images/widget-small.png" alt="Small Macro Regime widget: Risk-off, 13 out of 100, on a 0 to 100 track" width="150"> <img src="https://raw.githubusercontent.com/delphidigital/delphi-for-claude/main/docs/images/widget-medium.png" alt="Medium Macro Regime widget: Risk-off 13 out of 100, with Liquidity 32, Policy 37, Growth 45, Inflation 54 and Positioning 47" width="320"> <img src="https://raw.githubusercontent.com/delphidigital/delphi-for-claude/main/docs/images/widget-large.png" alt="Large Macro Regime widget: 13 out of 100, Risk-off, dated Dec 15, on a 0 to 100 scale, with bars for the five supporting gauges" width="300">
+
+Small, medium and large. The widget shows the same live numbers as [delphidigital.io/markets](https://delphidigital.io/markets).
 
 **Example: the Macro Regime widget on an iPhone**
 
