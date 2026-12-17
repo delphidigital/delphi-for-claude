@@ -37,7 +37,7 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 **Already added Delphi as a connector?** If you followed [delphidigital.io/connect](https://delphidigital.io/connect) before and added Delphi under **Settings → Connectors**, remove that connector once the plugin is installed. The plugin brings its own Delphi connector; with both, Claude has every Delphi tool twice and asks you to sign in to each.
 
-**In Claude Code**, install in one step (Claude Code 2.1.275 or later):
+**In Claude Code**, install in one step:
 
 ```
 /plugin install delphi --marketplace delphidigital/delphi-for-claude
