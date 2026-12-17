@@ -21,8 +21,8 @@ Gather these, calling independent tools together:
 
 Write it in this order, short enough to read in under two minutes:
 1. **Regime:** from the `macro_regime` gauge, `label.value` in words (e.g. "Risk-off") and `latest_100.value` rounded, out of 100, with `latest_100.date`. Never show `latest.value` (a raw z-score). The headline is its own series, not an average of the other gauges. Mention a gauge only when it stands out, with its own date.
-2. **House view:** 2–3 sentences from `body`, dated by `published_at`, linked to the House View page.
-3. **New for you:** the 3–6 most relevant items: title (linked), what it is (`user_facing_type`), one line from `summary`, date.
+2. **House view:** 2–3 sentences from `body`, dated by `published_at`, linked with the tool's `url`.
+3. **New for you:** the 3–6 most relevant items: title (linked with its `url`), what it is (`user_facing_type`), one line from `summary`, date.
 4. **On the watchlist:** items carry no update dates, so don't claim anything is new. List active items briefly (`instrument`, `status`, one line of `thesis`). Flag an item when a new-for-you piece covers it (its `matched_assets` names the asset behind the ticker, e.g. HYPE → Hyperliquid) or when its `monitoring` names a regime signal that the current regime bears on.
 
 When the markets tools aren't available, skip the Regime, House View and Watchlist sections and say once at the end that they're part of Delphi Pro.
@@ -33,7 +33,7 @@ When the person asks for the brief every day (or weekly), create a scheduled tas
 ## Regime-change alert (Pro)
 Needs `get_markets_dashboard`. Without it, say the alert is part of Delphi Pro and stop.
 
-Phone widgets can't send notifications, so a scheduled check covers this. The dashboard returns only the latest value, with no previous label or history, so the task carries the regime it watches:
+Phone widgets can't send notifications, so a scheduled check covers this. The task carries the regime it watches:
 1. Call `get_markets_dashboard` now and read the `macro_regime` gauge's `label.value`.
 2. Create a daily scheduled task (after the regime's daily update, e.g. mid-morning US Eastern) whose prompt says:
    - Call `get_markets_dashboard` from the Delphi connector at `https://delphidigital.io/mcp`, not any other Delphi-named connector.

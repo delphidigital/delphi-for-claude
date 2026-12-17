@@ -20,7 +20,7 @@ The `delphi` plugin's skills:
 
 | Skill | Does |
 |---|---|
-| `delphi-guardrails` | Rules every other skill follows: attribution, link patterns, Free vs Pro, no buy/sell advice, connector troubleshooting |
+| `delphi-guardrails` | Rules every other skill follows: attribution, links, Free vs Pro, reading Markets scores, the Allocation Index, no buy/sell advice, connector troubleshooting |
 | `delphi-research` | "What does Delphi think about X?", report summaries, how views changed |
 | `delphi-brief` | `/delphi-brief`, the daily brief, the regime-change alert |
 | `delphi-macro-widget` | The Macro Regime Home Screen widget |

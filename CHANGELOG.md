@@ -4,6 +4,17 @@ What's new in the Delphi plugin for Claude. Newest first. To get the latest vers
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.14] - 2026-12-17
+
+### Added
+- Ask how the Macro Regime or any of its scores has moved over time. (Pro)
+- Ask about Delphi's Markets charts, with the data behind them. (Pro)
+- Ask about Delphi's Allocation Index, Delphi's model allocation across asset classes. Claude presents it as Delphi's model, not a recommendation for you, and shows Delphi's statement on hypothetical results whenever it reports performance. (Pro)
+
+### Changed
+- Links to Reports, Notes, episodes and Delphi Markets pages come straight from Delphi, so they always open the right page.
+- Claude reads Delphi's guide to the Markets scores before explaining them.
+
 ## [0.1.13] - 2026-12-16
 
 ### Changed
@@ -107,6 +118,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - "Make me a Delphi macro regime widget": a Home Screen widget for iPhone, iPad or Android.
 - Ground rules for every answer: Delphi's views attributed and linked, no invented reports, and no buy or sell advice.
 
+[0.1.14]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.13...v0.1.14
 [0.1.13]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.12...v0.1.13
 [0.1.12]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.11...v0.1.12
 [0.1.11]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.10...v0.1.11

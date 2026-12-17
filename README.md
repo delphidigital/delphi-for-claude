@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
+- **0.1.14:** ask how the Macro Regime has moved, about Delphi's Markets charts, and about the Allocation Index (Pro). Links come straight from Delphi. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0114---2026-12-17)
 - **0.1.13:** pictures of the Macro Regime widget in each size. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0113---2026-12-16)
 - **0.1.12:** corrected plans: in Claude, the Macro Regime, its widget and its alert are part of Delphi Pro. Plus pictures of where to check for updates. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0112---2026-12-16)
-- **0.1.11:** no more "1 with warnings" on the Delphi marketplace, and the exact steps to get updates. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0111---2026-12-16)
 
 ## What you can do
 
@@ -18,6 +18,8 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 | "Send me my Delphi brief every morning" | A daily scheduled brief | Free (Pro sections need Pro) |
 | "Alert me when the macro regime changes" | A daily check that messages you when the regime flips | Pro |
 | "Make me a Delphi macro regime widget" | A Home Screen widget for iPhone/iPad (iOS 26.4+) or Android | Pro |
+| "How has Delphi's macro regime moved this year?" / "Show me the data behind Delphi's liquidity chart" | Score history and chart data from Delphi Markets | Pro |
+| "What is Delphi's Allocation Index now?" | Delphi's model allocation and its published statistics, never a recommendation for you | Pro |
 
 ## Install
 
@@ -88,7 +90,7 @@ See what changed in the [changelog](https://github.com/delphidigital/delphi-for-
 
 ## Plans
 
-Free Delphi accounts get search, full research reports and the research catch-up. Delphi Pro adds the Macro Regime (and its widget and alert), the House View and the Watchlist. See [delphidigital.io](https://delphidigital.io); for connector help, see [delphidigital.io/connect](https://delphidigital.io/connect).
+Free Delphi accounts get search, full research reports and the research catch-up. Delphi Pro adds Delphi Markets: the Macro Regime (and its widget and alert) and its history, the House View, the Watchlist, the chart library and the Allocation Index. See [delphidigital.io](https://delphidigital.io); for connector help, see [delphidigital.io/connect](https://delphidigital.io/connect).
 
 ## Not investment advice
 
