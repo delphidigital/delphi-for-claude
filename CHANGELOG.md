@@ -4,6 +4,11 @@ What's new in the Delphi plugin for Claude. Newest first. To get the latest vers
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.15] - 2026-12-17
+
+### Changed
+- Install says what to do if you added Delphi as a connector before: remove it once the plugin is installed, so Claude doesn't have every Delphi tool twice.
+
 ## [0.1.14] - 2026-12-17
 
 ### Added
@@ -118,6 +123,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - "Make me a Delphi macro regime widget": a Home Screen widget for iPhone, iPad or Android.
 - Ground rules for every answer: Delphi's views attributed and linked, no invented reports, and no buy or sell advice.
 
+[0.1.15]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.14...v0.1.15
 [0.1.14]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.13...v0.1.14
 [0.1.13]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.12...v0.1.13
 [0.1.12]: https://github.com/delphidigital/delphi-for-claude/compare/v0.1.11...v0.1.12

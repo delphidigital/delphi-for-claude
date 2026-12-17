@@ -4,9 +4,9 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 
 ## What's new
 
+- **0.1.15:** if you added Delphi as a connector before installing the plugin, how to remove the duplicate. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0115---2026-12-17)
 - **0.1.14:** ask how the Macro Regime has moved, about Delphi's Markets charts, and about the Allocation Index (Pro). Links come straight from Delphi. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0114---2026-12-17)
 - **0.1.13:** pictures of the Macro Regime widget in each size. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0113---2026-12-16)
-- **0.1.12:** corrected plans: in Claude, the Macro Regime, its widget and its alert are part of Delphi Pro. Plus pictures of where to check for updates. [Changelog](https://github.com/delphidigital/delphi-for-claude/blob/main/CHANGELOG.md#0112---2026-12-16)
 
 ## What you can do
 
@@ -35,13 +35,15 @@ The official Delphi Digital plugin for Claude. Ask what Delphi thinks about any 
 4. **Connect your Delphi account.** Installing doesn't sign you in. Open the Delphi plugin's **Connectors** tab, click **Connect**, and sign in with the Delphi account you use on the website. If sign-in loops, remove the connector and add it again.
 5. **On your phone,** open the Claude app and start a new chat. Delphi is ready to use there too.
 
+**Already added Delphi as a connector?** If you followed [delphidigital.io/connect](https://delphidigital.io/connect) before and added Delphi under **Settings → Connectors**, remove that connector once the plugin is installed. The plugin brings its own Delphi connector; with both, Claude has every Delphi tool twice and asks you to sign in to each.
+
 **In Claude Code**, install in one step (Claude Code 2.1.275 or later):
 
 ```
 /plugin install delphi --marketplace delphidigital/delphi-for-claude
 ```
 
-Then run `/mcp`, choose the Delphi server and sign in with your Delphi account.
+Then run `/mcp`, choose the Delphi server and sign in with your Delphi account. If you added Delphi before with `claude mcp add`, remove that one with `claude mcp remove delphi`.
 
 ## Widgets
 
